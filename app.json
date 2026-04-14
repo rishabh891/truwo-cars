@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Truwo",
+    "slug": "truwo-cars",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "truwo",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "cover",
+      "backgroundColor": "#0a0a0a"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "cars.truwo.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Truwo uses your camera to capture guided inspection photos of your car.",
+        "NSPhotoLibraryUsageDescription": "Truwo needs photo library access to upload car inspection photos.",
+        "NSMicrophoneUsageDescription": "Truwo uses the microphone for voice conversations with your AI concierge."
+      }
+    },
+    "android": {
+      "package": "cars.truwo.app",
+      "usesCleartextTraffic": true,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Truwo uses your camera to guide you through car inspection photos."
+        }
+      ],
+      "expo-asset",
+      [
+        "@config-plugins/react-native-webrtc",
+        {
+          "cameraPermission": "Truwo uses your camera for voice video sessions when needed.",
+          "microphonePermission": "Truwo uses the microphone for voice conversations with your AI concierge."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "buyerApiUrl": "",
+      "sellerApiUrl": ""
+    }
+  }
+}
